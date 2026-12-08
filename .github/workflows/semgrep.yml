@@ -32,7 +32,9 @@ jobs:
         run: |
           semgrep scan \
             --config p/security-audit \
+            --config p/csharp \
             --strict \
+            --verbose \
             --metrics=off \
             --json-output=semgrep-report.json \
             --sarif-output=semgrep-report.sarif \
